@@ -1,0 +1,842 @@
+[
+  {
+    "id": 1,
+    "category": "clean_valid",
+    "raw_output": "{\n    \"title\": \"Weekly Planning #1\",\n    \"tasks\": [\n        {\n            \"label\": \"Morning Workout\",\n            \"start_time\": \"08:00\",\n            \"end_time\": \"09:00\",\n            \"priority\": 3\n        },\n        {\n            \"label\": \"Project Sync\",\n            \"start_time\": \"10:00\",\n            \"end_time\": \"11:00\",\n            \"priority\": 2\n        },\n        {\n            \"label\": \"Deep Work Block\",\n            \"start_time\": \"12:00\",\n            \"end_time\": \"13:00\",\n            \"priority\": 1\n        }\n    ]\n}",
+    "expected_pass_raw": true,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 2,
+    "category": "clean_valid",
+    "raw_output": "{\n    \"title\": \"Afternoon Work #2\",\n    \"tasks\": [\n        {\n            \"label\": \"Code Review\",\n            \"start_time\": \"15:00\",\n            \"end_time\": \"16:00\",\n            \"priority\": 5\n        },\n        {\n            \"label\": \"Retrospective\",\n            \"start_time\": \"17:00\",\n            \"end_time\": \"18:00\",\n            \"priority\": 1\n        },\n        {\n            \"label\": \"Morning Workout\",\n            \"start_time\": \"19:00\",\n            \"end_time\": \"20:00\",\n            \"priority\": 1\n        }\n    ]\n}",
+    "expected_pass_raw": true,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 3,
+    "category": "clean_valid",
+    "raw_output": "{\n    \"title\": \"Afternoon Work #3\",\n    \"tasks\": [\n        {\n            \"label\": \"Morning Workout\",\n            \"start_time\": \"15:00\",\n            \"end_time\": \"16:00\",\n            \"priority\": 5\n        }\n    ]\n}",
+    "expected_pass_raw": true,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 4,
+    "category": "clean_valid",
+    "raw_output": "{\n    \"title\": \"Afternoon Work #4\",\n    \"tasks\": [\n        {\n            \"label\": \"Retrospective\",\n            \"start_time\": \"15:00\",\n            \"end_time\": \"16:00\",\n            \"priority\": 2\n        },\n        {\n            \"label\": \"Onboarding Session\",\n            \"start_time\": \"17:00\",\n            \"end_time\": \"18:00\",\n            \"priority\": 5\n        },\n        {\n            \"label\": \"Design Review\",\n            \"start_time\": \"19:00\",\n            \"end_time\": \"20:00\",\n            \"priority\": 1\n        }\n    ]\n}",
+    "expected_pass_raw": true,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 5,
+    "category": "clean_valid",
+    "raw_output": "{\n    \"title\": \"Morning Routine #5\",\n    \"tasks\": [\n        {\n            \"label\": \"Email Triage\",\n            \"start_time\": \"13:00\",\n            \"end_time\": \"14:00\",\n            \"priority\": 3\n        },\n        {\n            \"label\": \"Deep Work Block\",\n            \"start_time\": \"15:00\",\n            \"end_time\": \"16:00\",\n            \"priority\": 2\n        },\n        {\n            \"label\": \"Email Triage\",\n            \"start_time\": \"17:00\",\n            \"end_time\": \"18:00\",\n            \"priority\": 1\n        }\n    ]\n}",
+    "expected_pass_raw": true,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 6,
+    "category": "clean_valid",
+    "raw_output": "{\n    \"title\": \"Weekly Planning #6\",\n    \"tasks\": [\n        {\n            \"label\": \"Draft Proposal\",\n            \"start_time\": \"08:00\",\n            \"end_time\": \"09:00\",\n            \"priority\": 3\n        },\n        {\n            \"label\": \"Design Review\",\n            \"start_time\": \"10:00\",\n            \"end_time\": \"11:00\",\n            \"priority\": 1\n        }\n    ]\n}",
+    "expected_pass_raw": true,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 7,
+    "category": "clean_valid",
+    "raw_output": "{\n    \"title\": \"Product Launch Day #7\",\n    \"tasks\": [\n        {\n            \"label\": \"Client Demo\",\n            \"start_time\": \"15:00\",\n            \"end_time\": \"16:00\",\n            \"priority\": 4\n        },\n        {\n            \"label\": \"Code Review\",\n            \"start_time\": \"17:00\",\n            \"end_time\": \"18:00\",\n            \"priority\": 5\n        }\n    ]\n}",
+    "expected_pass_raw": true,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 8,
+    "category": "clean_valid",
+    "raw_output": "{\n    \"title\": \"Afternoon Work #8\",\n    \"tasks\": [\n        {\n            \"label\": \"1-on-1 Meeting\",\n            \"start_time\": \"12:00\",\n            \"end_time\": \"13:00\",\n            \"priority\": 1\n        },\n        {\n            \"label\": \"Team Standup\",\n            \"start_time\": \"14:00\",\n            \"end_time\": \"15:00\",\n            \"priority\": 2\n        },\n        {\n            \"label\": \"Sprint Planning\",\n            \"start_time\": \"16:00\",\n            \"end_time\": \"17:00\",\n            \"priority\": 1\n        }\n    ]\n}",
+    "expected_pass_raw": true,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 9,
+    "category": "clean_valid",
+    "raw_output": "{\n    \"title\": \"Weekly Planning #9\",\n    \"tasks\": [\n        {\n            \"label\": \"Design Review\",\n            \"start_time\": \"13:00\",\n            \"end_time\": \"14:00\",\n            \"priority\": 4\n        }\n    ]\n}",
+    "expected_pass_raw": true,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 10,
+    "category": "clean_valid",
+    "raw_output": "{\n    \"title\": \"Weekly Planning #10\",\n    \"tasks\": [\n        {\n            \"label\": \"Draft Proposal\",\n            \"start_time\": \"09:00\",\n            \"end_time\": \"10:00\",\n            \"priority\": 3\n        },\n        {\n            \"label\": \"1-on-1 Meeting\",\n            \"start_time\": \"11:00\",\n            \"end_time\": \"12:00\",\n            \"priority\": 3\n        }\n    ]\n}",
+    "expected_pass_raw": true,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 11,
+    "category": "clean_valid",
+    "raw_output": "{\n    \"title\": \"Product Launch Day #11\",\n    \"tasks\": [\n        {\n            \"label\": \"Lunch Break\",\n            \"start_time\": \"08:00\",\n            \"end_time\": \"09:00\",\n            \"priority\": 5\n        },\n        {\n            \"label\": \"Project Sync\",\n            \"start_time\": \"10:00\",\n            \"end_time\": \"11:00\",\n            \"priority\": 2\n        },\n        {\n            \"label\": \"Onboarding Session\",\n            \"start_time\": \"12:00\",\n            \"end_time\": \"13:00\",\n            \"priority\": 4\n        }\n    ]\n}",
+    "expected_pass_raw": true,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 12,
+    "category": "clean_valid",
+    "raw_output": "{\n    \"title\": \"Engineering Sprint #12\",\n    \"tasks\": [\n        {\n            \"label\": \"Project Sync\",\n            \"start_time\": \"15:00\",\n            \"end_time\": \"16:00\",\n            \"priority\": 3\n        },\n        {\n            \"label\": \"Team Standup\",\n            \"start_time\": \"17:00\",\n            \"end_time\": \"18:00\",\n            \"priority\": 2\n        },\n        {\n            \"label\": \"Team Standup\",\n            \"start_time\": \"19:00\",\n            \"end_time\": \"20:00\",\n            \"priority\": 3\n        }\n    ]\n}",
+    "expected_pass_raw": true,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 13,
+    "category": "markdown_fence",
+    "raw_output": "```json\n{\n    \"title\": \"Weekly Planning #13\",\n    \"tasks\": [\n        {\n            \"label\": \"1-on-1 Meeting\",\n            \"start_time\": \"08:00\",\n            \"end_time\": \"09:00\",\n            \"priority\": 5\n        },\n        {\n            \"label\": \"Email Triage\",\n            \"start_time\": \"10:00\",\n            \"end_time\": \"11:00\",\n            \"priority\": 2\n        }\n    ]\n}\n```",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 14,
+    "category": "markdown_fence",
+    "raw_output": "```json\n{\n    \"title\": \"Afternoon Work #14\",\n    \"tasks\": [\n        {\n            \"label\": \"Onboarding Session\",\n            \"start_time\": \"13:00\",\n            \"end_time\": \"14:00\",\n            \"priority\": 2\n        },\n        {\n            \"label\": \"Design Review\",\n            \"start_time\": \"15:00\",\n            \"end_time\": \"16:00\",\n            \"priority\": 2\n        }\n    ]\n}\n```",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 15,
+    "category": "markdown_fence",
+    "raw_output": "```json\n{\n    \"title\": \"Afternoon Work #15\",\n    \"tasks\": [\n        {\n            \"label\": \"Design Review\",\n            \"start_time\": \"15:00\",\n            \"end_time\": \"16:00\",\n            \"priority\": 5\n        },\n        {\n            \"label\": \"Retrospective\",\n            \"start_time\": \"17:00\",\n            \"end_time\": \"18:00\",\n            \"priority\": 5\n        },\n        {\n            \"label\": \"Customer Call\",\n            \"start_time\": \"19:00\",\n            \"end_time\": \"20:00\",\n            \"priority\": 3\n        }\n    ]\n}\n```",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 16,
+    "category": "markdown_fence",
+    "raw_output": "```json\n{\n    \"title\": \"Morning Routine #16\",\n    \"tasks\": [\n        {\n            \"label\": \"Budget Review\",\n            \"start_time\": \"15:00\",\n            \"end_time\": \"16:00\",\n            \"priority\": 1\n        }\n    ]\n}\n```",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 17,
+    "category": "markdown_fence",
+    "raw_output": "```json\n{\n    \"title\": \"Client Onboarding #17\",\n    \"tasks\": [\n        {\n            \"label\": \"Lunch Break\",\n            \"start_time\": \"09:00\",\n            \"end_time\": \"10:00\",\n            \"priority\": 4\n        }\n    ]\n}\n```",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 18,
+    "category": "markdown_fence",
+    "raw_output": "```json\n{\n    \"title\": \"Engineering Sprint #18\",\n    \"tasks\": [\n        {\n            \"label\": \"Customer Call\",\n            \"start_time\": \"13:00\",\n            \"end_time\": \"14:00\",\n            \"priority\": 5\n        }\n    ]\n}\n```",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 19,
+    "category": "markdown_fence",
+    "raw_output": "```json\n{\n    \"title\": \"Engineering Sprint #19\",\n    \"tasks\": [\n        {\n            \"label\": \"Morning Workout\",\n            \"start_time\": \"11:00\",\n            \"end_time\": \"12:00\",\n            \"priority\": 1\n        },\n        {\n            \"label\": \"Design Review\",\n            \"start_time\": \"13:00\",\n            \"end_time\": \"14:00\",\n            \"priority\": 3\n        },\n        {\n            \"label\": \"Client Demo\",\n            \"start_time\": \"15:00\",\n            \"end_time\": \"16:00\",\n            \"priority\": 3\n        }\n    ]\n}\n```",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 20,
+    "category": "markdown_fence",
+    "raw_output": "```json\n{\n    \"title\": \"Client Onboarding #20\",\n    \"tasks\": [\n        {\n            \"label\": \"Morning Workout\",\n            \"start_time\": \"14:00\",\n            \"end_time\": \"15:00\",\n            \"priority\": 3\n        }\n    ]\n}\n```",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 21,
+    "category": "markdown_fence",
+    "raw_output": "```json\n{\n    \"title\": \"Weekly Planning #21\",\n    \"tasks\": [\n        {\n            \"label\": \"Client Demo\",\n            \"start_time\": \"15:00\",\n            \"end_time\": \"16:00\",\n            \"priority\": 3\n        }\n    ]\n}\n```",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 22,
+    "category": "markdown_fence",
+    "raw_output": "```json\n{\n    \"title\": \"Product Launch Day #22\",\n    \"tasks\": [\n        {\n            \"label\": \"Deep Work Block\",\n            \"start_time\": \"10:00\",\n            \"end_time\": \"11:00\",\n            \"priority\": 3\n        },\n        {\n            \"label\": \"Lunch Break\",\n            \"start_time\": \"12:00\",\n            \"end_time\": \"13:00\",\n            \"priority\": 5\n        },\n        {\n            \"label\": \"Morning Workout\",\n            \"start_time\": \"14:00\",\n            \"end_time\": \"15:00\",\n            \"priority\": 5\n        }\n    ]\n}\n```",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 23,
+    "category": "markdown_fence",
+    "raw_output": "```json\n{\n    \"title\": \"Morning Routine #23\",\n    \"tasks\": [\n        {\n            \"label\": \"Client Demo\",\n            \"start_time\": \"07:00\",\n            \"end_time\": \"08:00\",\n            \"priority\": 3\n        },\n        {\n            \"label\": \"Sprint Planning\",\n            \"start_time\": \"09:00\",\n            \"end_time\": \"10:00\",\n            \"priority\": 2\n        }\n    ]\n}\n```",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 24,
+    "category": "markdown_fence",
+    "raw_output": "```json\n{\n    \"title\": \"Morning Routine #24\",\n    \"tasks\": [\n        {\n            \"label\": \"Code Review\",\n            \"start_time\": \"08:00\",\n            \"end_time\": \"09:00\",\n            \"priority\": 4\n        }\n    ]\n}\n```",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 25,
+    "category": "conversational_wrapper",
+    "raw_output": "Sure! Here is the schedule you asked for:\n\n{\n    \"title\": \"Client Onboarding #25\",\n    \"tasks\": [\n        {\n            \"label\": \"Deep Work Block\",\n            \"start_time\": \"09:00\",\n            \"end_time\": \"10:00\",\n            \"priority\": 4\n        },\n        {\n            \"label\": \"Lunch Break\",\n            \"start_time\": \"11:00\",\n            \"end_time\": \"12:00\",\n            \"priority\": 3\n        },\n        {\n            \"label\": \"Retrospective\",\n            \"start_time\": \"13:00\",\n            \"end_time\": \"14:00\",\n            \"priority\": 2\n        }\n    ]\n}\n\nLet me know if you'd like changes!",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 26,
+    "category": "conversational_wrapper",
+    "raw_output": "Sure! Here is the schedule you asked for:\n\n{\n    \"title\": \"Afternoon Work #26\",\n    \"tasks\": [\n        {\n            \"label\": \"Sprint Planning\",\n            \"start_time\": \"10:00\",\n            \"end_time\": \"11:00\",\n            \"priority\": 4\n        },\n        {\n            \"label\": \"Draft Proposal\",\n            \"start_time\": \"12:00\",\n            \"end_time\": \"13:00\",\n            \"priority\": 4\n        },\n        {\n            \"label\": \"Onboarding Session\",\n            \"start_time\": \"14:00\",\n            \"end_time\": \"15:00\",\n            \"priority\": 1\n        }\n    ]\n}\n\nLet me know if you'd like changes!",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 27,
+    "category": "conversational_wrapper",
+    "raw_output": "Sure! Here is the schedule you asked for:\n\n{\n    \"title\": \"Client Onboarding #27\",\n    \"tasks\": [\n        {\n            \"label\": \"Email Triage\",\n            \"start_time\": \"08:00\",\n            \"end_time\": \"09:00\",\n            \"priority\": 1\n        }\n    ]\n}\n\nLet me know if you'd like changes!",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 28,
+    "category": "conversational_wrapper",
+    "raw_output": "Sure! Here is the schedule you asked for:\n\n{\n    \"title\": \"Morning Routine #28\",\n    \"tasks\": [\n        {\n            \"label\": \"Project Sync\",\n            \"start_time\": \"10:00\",\n            \"end_time\": \"11:00\",\n            \"priority\": 1\n        },\n        {\n            \"label\": \"Code Review\",\n            \"start_time\": \"12:00\",\n            \"end_time\": \"13:00\",\n            \"priority\": 1\n        },\n        {\n            \"label\": \"Project Sync\",\n            \"start_time\": \"14:00\",\n            \"end_time\": \"15:00\",\n            \"priority\": 1\n        }\n    ]\n}\n\nLet me know if you'd like changes!",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 29,
+    "category": "conversational_wrapper",
+    "raw_output": "Sure! Here is the schedule you asked for:\n\n{\n    \"title\": \"Client Onboarding #29\",\n    \"tasks\": [\n        {\n            \"label\": \"Project Sync\",\n            \"start_time\": \"08:00\",\n            \"end_time\": \"09:00\",\n            \"priority\": 3\n        },\n        {\n            \"label\": \"Budget Review\",\n            \"start_time\": \"10:00\",\n            \"end_time\": \"11:00\",\n            \"priority\": 2\n        }\n    ]\n}\n\nLet me know if you'd like changes!",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 30,
+    "category": "conversational_wrapper",
+    "raw_output": "Sure! Here is the schedule you asked for:\n\n{\n    \"title\": \"Engineering Sprint #30\",\n    \"tasks\": [\n        {\n            \"label\": \"Project Sync\",\n            \"start_time\": \"14:00\",\n            \"end_time\": \"15:00\",\n            \"priority\": 4\n        }\n    ]\n}\n\nLet me know if you'd like changes!",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 31,
+    "category": "conversational_wrapper",
+    "raw_output": "Sure! Here is the schedule you asked for:\n\n{\n    \"title\": \"Product Launch Day #31\",\n    \"tasks\": [\n        {\n            \"label\": \"Client Demo\",\n            \"start_time\": \"08:00\",\n            \"end_time\": \"09:00\",\n            \"priority\": 4\n        }\n    ]\n}\n\nLet me know if you'd like changes!",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 32,
+    "category": "conversational_wrapper",
+    "raw_output": "Sure! Here is the schedule you asked for:\n\n{\n    \"title\": \"Engineering Sprint #32\",\n    \"tasks\": [\n        {\n            \"label\": \"Onboarding Session\",\n            \"start_time\": \"13:00\",\n            \"end_time\": \"14:00\",\n            \"priority\": 1\n        },\n        {\n            \"label\": \"Client Demo\",\n            \"start_time\": \"15:00\",\n            \"end_time\": \"16:00\",\n            \"priority\": 1\n        }\n    ]\n}\n\nLet me know if you'd like changes!",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 33,
+    "category": "conversational_wrapper",
+    "raw_output": "Sure! Here is the schedule you asked for:\n\n{\n    \"title\": \"Engineering Sprint #33\",\n    \"tasks\": [\n        {\n            \"label\": \"Client Demo\",\n            \"start_time\": \"12:00\",\n            \"end_time\": \"13:00\",\n            \"priority\": 2\n        },\n        {\n            \"label\": \"1-on-1 Meeting\",\n            \"start_time\": \"14:00\",\n            \"end_time\": \"15:00\",\n            \"priority\": 2\n        },\n        {\n            \"label\": \"Onboarding Session\",\n            \"start_time\": \"16:00\",\n            \"end_time\": \"17:00\",\n            \"priority\": 2\n        }\n    ]\n}\n\nLet me know if you'd like changes!",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 34,
+    "category": "conversational_wrapper",
+    "raw_output": "Sure! Here is the schedule you asked for:\n\n{\n    \"title\": \"Morning Routine #34\",\n    \"tasks\": [\n        {\n            \"label\": \"Onboarding Session\",\n            \"start_time\": \"11:00\",\n            \"end_time\": \"12:00\",\n            \"priority\": 2\n        }\n    ]\n}\n\nLet me know if you'd like changes!",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 35,
+    "category": "conversational_wrapper",
+    "raw_output": "Sure! Here is the schedule you asked for:\n\n{\n    \"title\": \"Afternoon Work #35\",\n    \"tasks\": [\n        {\n            \"label\": \"Client Demo\",\n            \"start_time\": \"15:00\",\n            \"end_time\": \"16:00\",\n            \"priority\": 1\n        },\n        {\n            \"label\": \"Morning Workout\",\n            \"start_time\": \"17:00\",\n            \"end_time\": \"18:00\",\n            \"priority\": 1\n        }\n    ]\n}\n\nLet me know if you'd like changes!",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 36,
+    "category": "conversational_wrapper",
+    "raw_output": "Sure! Here is the schedule you asked for:\n\n{\n    \"title\": \"Afternoon Work #36\",\n    \"tasks\": [\n        {\n            \"label\": \"Budget Review\",\n            \"start_time\": \"13:00\",\n            \"end_time\": \"14:00\",\n            \"priority\": 4\n        }\n    ]\n}\n\nLet me know if you'd like changes!",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 37,
+    "category": "trailing_comma",
+    "raw_output": "{\n    \"title\": \"Product Launch Day #37\",\n    \"tasks\": [\n        {\n            \"label\": \"Lunch Break\",\n            \"start_time\": \"07:00\",\n            \"end_time\": \"08:00\",\n            \"priority\": 4\n        },\n        {\n            \"label\": \"Morning Workout\",\n            \"start_time\": \"09:00\",\n            \"end_time\": \"10:00\",\n            \"priority\": 4\n        },\n    ]\n}",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 38,
+    "category": "trailing_comma",
+    "raw_output": "{\n    \"title\": \"Afternoon Work #38\",\n    \"tasks\": [\n        {\n            \"label\": \"Retrospective\",\n            \"start_time\": \"11:00\",\n            \"end_time\": \"12:00\",\n            \"priority\": 5\n        },\n        {\n            \"label\": \"Budget Review\",\n            \"start_time\": \"13:00\",\n            \"end_time\": \"14:00\",\n            \"priority\": 2\n        },\n    ]\n}",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 39,
+    "category": "trailing_comma",
+    "raw_output": "{\n    \"title\": \"Morning Routine #39\",\n    \"tasks\": [\n        {\n            \"label\": \"Team Standup\",\n            \"start_time\": \"10:00\",\n            \"end_time\": \"11:00\",\n            \"priority\": 5\n        },\n        {\n            \"label\": \"Team Standup\",\n            \"start_time\": \"12:00\",\n            \"end_time\": \"13:00\",\n            \"priority\": 3\n        },\n    ]\n}",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 40,
+    "category": "trailing_comma",
+    "raw_output": "{\n    \"title\": \"Client Onboarding #40\",\n    \"tasks\": [\n        {\n            \"label\": \"Lunch Break\",\n            \"start_time\": \"14:00\",\n            \"end_time\": \"15:00\",\n            \"priority\": 1\n        },\n    ]\n}",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 41,
+    "category": "trailing_comma",
+    "raw_output": "{\n    \"title\": \"Morning Routine #41\",\n    \"tasks\": [\n        {\n            \"label\": \"Code Review\",\n            \"start_time\": \"09:00\",\n            \"end_time\": \"10:00\",\n            \"priority\": 5\n        },\n    ]\n}",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 42,
+    "category": "trailing_comma",
+    "raw_output": "{\n    \"title\": \"Morning Routine #42\",\n    \"tasks\": [\n        {\n            \"label\": \"Customer Call\",\n            \"start_time\": \"10:00\",\n            \"end_time\": \"11:00\",\n            \"priority\": 1\n        },\n        {\n            \"label\": \"Project Sync\",\n            \"start_time\": \"12:00\",\n            \"end_time\": \"13:00\",\n            \"priority\": 5\n        },\n        {\n            \"label\": \"Team Standup\",\n            \"start_time\": \"14:00\",\n            \"end_time\": \"15:00\",\n            \"priority\": 5\n        },\n    ]\n}",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 43,
+    "category": "trailing_comma",
+    "raw_output": "{\n    \"title\": \"Afternoon Work #43\",\n    \"tasks\": [\n        {\n            \"label\": \"Email Triage\",\n            \"start_time\": \"15:00\",\n            \"end_time\": \"16:00\",\n            \"priority\": 3\n        },\n        {\n            \"label\": \"1-on-1 Meeting\",\n            \"start_time\": \"17:00\",\n            \"end_time\": \"18:00\",\n            \"priority\": 3\n        },\n    ]\n}",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 44,
+    "category": "trailing_comma",
+    "raw_output": "{\n    \"title\": \"Morning Routine #44\",\n    \"tasks\": [\n        {\n            \"label\": \"Deep Work Block\",\n            \"start_time\": \"13:00\",\n            \"end_time\": \"14:00\",\n            \"priority\": 3\n        },\n        {\n            \"label\": \"Onboarding Session\",\n            \"start_time\": \"15:00\",\n            \"end_time\": \"16:00\",\n            \"priority\": 3\n        },\n    ]\n}",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 45,
+    "category": "trailing_comma",
+    "raw_output": "{\n    \"title\": \"Client Onboarding #45\",\n    \"tasks\": [\n        {\n            \"label\": \"Client Demo\",\n            \"start_time\": \"14:00\",\n            \"end_time\": \"15:00\",\n            \"priority\": 1\n        },\n    ]\n}",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 46,
+    "category": "trailing_comma",
+    "raw_output": "{\n    \"title\": \"Product Launch Day #46\",\n    \"tasks\": [\n        {\n            \"label\": \"Design Review\",\n            \"start_time\": \"15:00\",\n            \"end_time\": \"16:00\",\n            \"priority\": 2\n        },\n    ]\n}",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 47,
+    "category": "trailing_comma",
+    "raw_output": "{\n    \"title\": \"Afternoon Work #47\",\n    \"tasks\": [\n        {\n            \"label\": \"Draft Proposal\",\n            \"start_time\": \"10:00\",\n            \"end_time\": \"11:00\",\n            \"priority\": 3\n        },\n    ]\n}",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 48,
+    "category": "trailing_comma",
+    "raw_output": "{\n    \"title\": \"Product Launch Day #48\",\n    \"tasks\": [\n        {\n            \"label\": \"Sprint Planning\",\n            \"start_time\": \"15:00\",\n            \"end_time\": \"16:00\",\n            \"priority\": 5\n        },\n        {\n            \"label\": \"Morning Workout\",\n            \"start_time\": \"17:00\",\n            \"end_time\": \"18:00\",\n            \"priority\": 5\n        },\n    ]\n}",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 49,
+    "category": "numeric_string",
+    "raw_output": "{\n    \"title\": \"Product Launch Day #49\",\n    \"tasks\": [\n        {\n            \"label\": \"Deep Work Block\",\n            \"start_time\": \"08:00\",\n            \"end_time\": \"09:00\",\n            \"priority\": \"3\"\n        },\n        {\n            \"label\": \"Client Demo\",\n            \"start_time\": \"10:00\",\n            \"end_time\": \"11:00\",\n            \"priority\": \"1\"\n        },\n        {\n            \"label\": \"Deep Work Block\",\n            \"start_time\": \"12:00\",\n            \"end_time\": \"13:00\",\n            \"priority\": \"3\"\n        }\n    ]\n}",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 50,
+    "category": "numeric_string",
+    "raw_output": "{\n    \"title\": \"Morning Routine #50\",\n    \"tasks\": [\n        {\n            \"label\": \"Email Triage\",\n            \"start_time\": \"10:00\",\n            \"end_time\": \"11:00\",\n            \"priority\": \"2\"\n        },\n        {\n            \"label\": \"Design Review\",\n            \"start_time\": \"12:00\",\n            \"end_time\": \"13:00\",\n            \"priority\": \"5\"\n        },\n        {\n            \"label\": \"Budget Review\",\n            \"start_time\": \"14:00\",\n            \"end_time\": \"15:00\",\n            \"priority\": \"3\"\n        }\n    ]\n}",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 51,
+    "category": "numeric_string",
+    "raw_output": "{\n    \"title\": \"Morning Routine #51\",\n    \"tasks\": [\n        {\n            \"label\": \"Design Review\",\n            \"start_time\": \"13:00\",\n            \"end_time\": \"14:00\",\n            \"priority\": \"1\"\n        }\n    ]\n}",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 52,
+    "category": "numeric_string",
+    "raw_output": "{\n    \"title\": \"Weekly Planning #52\",\n    \"tasks\": [\n        {\n            \"label\": \"Design Review\",\n            \"start_time\": \"09:00\",\n            \"end_time\": \"10:00\",\n            \"priority\": \"2\"\n        },\n        {\n            \"label\": \"Onboarding Session\",\n            \"start_time\": \"11:00\",\n            \"end_time\": \"12:00\",\n            \"priority\": \"5\"\n        }\n    ]\n}",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 53,
+    "category": "numeric_string",
+    "raw_output": "{\n    \"title\": \"Client Onboarding #53\",\n    \"tasks\": [\n        {\n            \"label\": \"Morning Workout\",\n            \"start_time\": \"15:00\",\n            \"end_time\": \"16:00\",\n            \"priority\": \"1\"\n        },\n        {\n            \"label\": \"Code Review\",\n            \"start_time\": \"17:00\",\n            \"end_time\": \"18:00\",\n            \"priority\": \"2\"\n        }\n    ]\n}",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 54,
+    "category": "numeric_string",
+    "raw_output": "{\n    \"title\": \"Afternoon Work #54\",\n    \"tasks\": [\n        {\n            \"label\": \"Deep Work Block\",\n            \"start_time\": \"12:00\",\n            \"end_time\": \"13:00\",\n            \"priority\": \"4\"\n        }\n    ]\n}",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 55,
+    "category": "numeric_string",
+    "raw_output": "{\n    \"title\": \"Product Launch Day #55\",\n    \"tasks\": [\n        {\n            \"label\": \"Draft Proposal\",\n            \"start_time\": \"11:00\",\n            \"end_time\": \"12:00\",\n            \"priority\": \"1\"\n        }\n    ]\n}",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 56,
+    "category": "numeric_string",
+    "raw_output": "{\n    \"title\": \"Client Onboarding #56\",\n    \"tasks\": [\n        {\n            \"label\": \"Client Demo\",\n            \"start_time\": \"10:00\",\n            \"end_time\": \"11:00\",\n            \"priority\": \"3\"\n        }\n    ]\n}",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 57,
+    "category": "numeric_string",
+    "raw_output": "{\n    \"title\": \"Morning Routine #57\",\n    \"tasks\": [\n        {\n            \"label\": \"Project Sync\",\n            \"start_time\": \"09:00\",\n            \"end_time\": \"10:00\",\n            \"priority\": \"2\"\n        },\n        {\n            \"label\": \"Lunch Break\",\n            \"start_time\": \"11:00\",\n            \"end_time\": \"12:00\",\n            \"priority\": \"4\"\n        }\n    ]\n}",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 58,
+    "category": "numeric_string",
+    "raw_output": "{\n    \"title\": \"Product Launch Day #58\",\n    \"tasks\": [\n        {\n            \"label\": \"Retrospective\",\n            \"start_time\": \"12:00\",\n            \"end_time\": \"13:00\",\n            \"priority\": \"2\"\n        }\n    ]\n}",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 59,
+    "category": "numeric_string",
+    "raw_output": "{\n    \"title\": \"Engineering Sprint #59\",\n    \"tasks\": [\n        {\n            \"label\": \"Customer Call\",\n            \"start_time\": \"08:00\",\n            \"end_time\": \"09:00\",\n            \"priority\": \"1\"\n        }\n    ]\n}",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 60,
+    "category": "numeric_string",
+    "raw_output": "{\n    \"title\": \"Product Launch Day #60\",\n    \"tasks\": [\n        {\n            \"label\": \"Onboarding Session\",\n            \"start_time\": \"10:00\",\n            \"end_time\": \"11:00\",\n            \"priority\": \"3\"\n        }\n    ]\n}",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 61,
+    "category": "combined_messy",
+    "raw_output": "Here's your schedule:\n```json\n{\n    \"title\": \"Engineering Sprint #61\",\n    \"tasks\": [\n        {\n            \"label\": \"Morning Workout\",\n            \"start_time\": \"10:00\",\n            \"end_time\": \"11:00\",\n            \"priority\": \"2\"\n        },\n    ]\n}\n```\nHope that helps!",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 62,
+    "category": "combined_messy",
+    "raw_output": "Here's your schedule:\n```json\n{\n    \"title\": \"Engineering Sprint #62\",\n    \"tasks\": [\n        {\n            \"label\": \"Code Review\",\n            \"start_time\": \"11:00\",\n            \"end_time\": \"12:00\",\n            \"priority\": \"3\"\n        },\n        {\n            \"label\": \"Draft Proposal\",\n            \"start_time\": \"13:00\",\n            \"end_time\": \"14:00\",\n            \"priority\": \"5\"\n        },\n    ]\n}\n```\nHope that helps!",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 63,
+    "category": "combined_messy",
+    "raw_output": "Here's your schedule:\n```json\n{\n    \"title\": \"Product Launch Day #63\",\n    \"tasks\": [\n        {\n            \"label\": \"Email Triage\",\n            \"start_time\": \"15:00\",\n            \"end_time\": \"16:00\",\n            \"priority\": \"1\"\n        },\n        {\n            \"label\": \"Client Demo\",\n            \"start_time\": \"17:00\",\n            \"end_time\": \"18:00\",\n            \"priority\": \"3\"\n        },\n        {\n            \"label\": \"Lunch Break\",\n            \"start_time\": \"19:00\",\n            \"end_time\": \"20:00\",\n            \"priority\": \"5\"\n        },\n    ]\n}\n```\nHope that helps!",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 64,
+    "category": "combined_messy",
+    "raw_output": "Here's your schedule:\n```json\n{\n    \"title\": \"Weekly Planning #64\",\n    \"tasks\": [\n        {\n            \"label\": \"Retrospective\",\n            \"start_time\": \"08:00\",\n            \"end_time\": \"09:00\",\n            \"priority\": \"3\"\n        },\n    ]\n}\n```\nHope that helps!",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 65,
+    "category": "combined_messy",
+    "raw_output": "Here's your schedule:\n```json\n{\n    \"title\": \"Morning Routine #65\",\n    \"tasks\": [\n        {\n            \"label\": \"Client Demo\",\n            \"start_time\": \"13:00\",\n            \"end_time\": \"14:00\",\n            \"priority\": \"4\"\n        },\n        {\n            \"label\": \"1-on-1 Meeting\",\n            \"start_time\": \"15:00\",\n            \"end_time\": \"16:00\",\n            \"priority\": \"3\"\n        },\n    ]\n}\n```\nHope that helps!",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 66,
+    "category": "combined_messy",
+    "raw_output": "Here's your schedule:\n```json\n{\n    \"title\": \"Weekly Planning #66\",\n    \"tasks\": [\n        {\n            \"label\": \"Morning Workout\",\n            \"start_time\": \"13:00\",\n            \"end_time\": \"14:00\",\n            \"priority\": \"5\"\n        },\n        {\n            \"label\": \"1-on-1 Meeting\",\n            \"start_time\": \"15:00\",\n            \"end_time\": \"16:00\",\n            \"priority\": \"3\"\n        },\n        {\n            \"label\": \"Retrospective\",\n            \"start_time\": \"17:00\",\n            \"end_time\": \"18:00\",\n            \"priority\": \"1\"\n        },\n    ]\n}\n```\nHope that helps!",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 67,
+    "category": "combined_messy",
+    "raw_output": "Here's your schedule:\n```json\n{\n    \"title\": \"Product Launch Day #67\",\n    \"tasks\": [\n        {\n            \"label\": \"Client Demo\",\n            \"start_time\": \"12:00\",\n            \"end_time\": \"13:00\",\n            \"priority\": \"3\"\n        },\n        {\n            \"label\": \"Sprint Planning\",\n            \"start_time\": \"14:00\",\n            \"end_time\": \"15:00\",\n            \"priority\": \"4\"\n        },\n    ]\n}\n```\nHope that helps!",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 68,
+    "category": "combined_messy",
+    "raw_output": "Here's your schedule:\n```json\n{\n    \"title\": \"Weekly Planning #68\",\n    \"tasks\": [\n        {\n            \"label\": \"Deep Work Block\",\n            \"start_time\": \"11:00\",\n            \"end_time\": \"12:00\",\n            \"priority\": \"2\"\n        },\n        {\n            \"label\": \"Retrospective\",\n            \"start_time\": \"13:00\",\n            \"end_time\": \"14:00\",\n            \"priority\": \"4\"\n        },\n    ]\n}\n```\nHope that helps!",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 69,
+    "category": "combined_messy",
+    "raw_output": "Here's your schedule:\n```json\n{\n    \"title\": \"Engineering Sprint #69\",\n    \"tasks\": [\n        {\n            \"label\": \"Sprint Planning\",\n            \"start_time\": \"09:00\",\n            \"end_time\": \"10:00\",\n            \"priority\": \"4\"\n        },\n        {\n            \"label\": \"Morning Workout\",\n            \"start_time\": \"11:00\",\n            \"end_time\": \"12:00\",\n            \"priority\": \"3\"\n        },\n        {\n            \"label\": \"Sprint Planning\",\n            \"start_time\": \"13:00\",\n            \"end_time\": \"14:00\",\n            \"priority\": \"2\"\n        },\n    ]\n}\n```\nHope that helps!",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 70,
+    "category": "combined_messy",
+    "raw_output": "Here's your schedule:\n```json\n{\n    \"title\": \"Weekly Planning #70\",\n    \"tasks\": [\n        {\n            \"label\": \"Onboarding Session\",\n            \"start_time\": \"12:00\",\n            \"end_time\": \"13:00\",\n            \"priority\": \"4\"\n        },\n        {\n            \"label\": \"Onboarding Session\",\n            \"start_time\": \"14:00\",\n            \"end_time\": \"15:00\",\n            \"priority\": \"2\"\n        },\n        {\n            \"label\": \"Budget Review\",\n            \"start_time\": \"16:00\",\n            \"end_time\": \"17:00\",\n            \"priority\": \"2\"\n        },\n    ]\n}\n```\nHope that helps!",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 71,
+    "category": "combined_messy",
+    "raw_output": "Here's your schedule:\n```json\n{\n    \"title\": \"Afternoon Work #71\",\n    \"tasks\": [\n        {\n            \"label\": \"Email Triage\",\n            \"start_time\": \"11:00\",\n            \"end_time\": \"12:00\",\n            \"priority\": \"1\"\n        },\n    ]\n}\n```\nHope that helps!",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 72,
+    "category": "combined_messy",
+    "raw_output": "Here's your schedule:\n```json\n{\n    \"title\": \"Engineering Sprint #72\",\n    \"tasks\": [\n        {\n            \"label\": \"Project Sync\",\n            \"start_time\": \"11:00\",\n            \"end_time\": \"12:00\",\n            \"priority\": \"2\"\n        },\n        {\n            \"label\": \"Deep Work Block\",\n            \"start_time\": \"13:00\",\n            \"end_time\": \"14:00\",\n            \"priority\": \"1\"\n        },\n        {\n            \"label\": \"Team Standup\",\n            \"start_time\": \"15:00\",\n            \"end_time\": \"16:00\",\n            \"priority\": \"2\"\n        },\n    ]\n}\n```\nHope that helps!",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": true
+  },
+  {
+    "id": 73,
+    "category": "missing_field",
+    "raw_output": "{\n    \"title\": \"Afternoon Work #73\",\n    \"tasks\": [\n        {\n            \"start_time\": \"08:00\",\n            \"end_time\": \"09:00\",\n            \"priority\": 4\n        },\n        {\n            \"label\": \"1-on-1 Meeting\",\n            \"start_time\": \"10:00\",\n            \"end_time\": \"11:00\",\n            \"priority\": 4\n        },\n        {\n            \"label\": \"Budget Review\",\n            \"start_time\": \"12:00\",\n            \"end_time\": \"13:00\",\n            \"priority\": 4\n        }\n    ]\n}",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": false
+  },
+  {
+    "id": 74,
+    "category": "missing_field",
+    "raw_output": "{\n    \"title\": \"Afternoon Work #74\",\n    \"tasks\": [\n        {\n            \"start_time\": \"07:00\",\n            \"end_time\": \"08:00\",\n            \"priority\": 4\n        }\n    ]\n}",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": false
+  },
+  {
+    "id": 75,
+    "category": "missing_field",
+    "raw_output": "{\n    \"title\": \"Client Onboarding #75\",\n    \"tasks\": [\n        {\n            \"start_time\": \"15:00\",\n            \"end_time\": \"16:00\",\n            \"priority\": 1\n        }\n    ]\n}",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": false
+  },
+  {
+    "id": 76,
+    "category": "missing_field",
+    "raw_output": "{\n    \"title\": \"Engineering Sprint #76\",\n    \"tasks\": [\n        {\n            \"start_time\": \"08:00\",\n            \"end_time\": \"09:00\",\n            \"priority\": 2\n        }\n    ]\n}",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": false
+  },
+  {
+    "id": 77,
+    "category": "missing_field",
+    "raw_output": "{\n    \"title\": \"Weekly Planning #77\",\n    \"tasks\": [\n        {\n            \"start_time\": \"15:00\",\n            \"end_time\": \"16:00\",\n            \"priority\": 4\n        },\n        {\n            \"label\": \"Retrospective\",\n            \"start_time\": \"17:00\",\n            \"end_time\": \"18:00\",\n            \"priority\": 5\n        },\n        {\n            \"label\": \"Onboarding Session\",\n            \"start_time\": \"19:00\",\n            \"end_time\": \"20:00\",\n            \"priority\": 2\n        }\n    ]\n}",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": false
+  },
+  {
+    "id": 78,
+    "category": "missing_field",
+    "raw_output": "{\n    \"title\": \"Engineering Sprint #78\",\n    \"tasks\": [\n        {\n            \"start_time\": \"14:00\",\n            \"end_time\": \"15:00\",\n            \"priority\": 2\n        },\n        {\n            \"label\": \"Design Review\",\n            \"start_time\": \"16:00\",\n            \"end_time\": \"17:00\",\n            \"priority\": 5\n        }\n    ]\n}",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": false
+  },
+  {
+    "id": 79,
+    "category": "missing_field",
+    "raw_output": "{\n    \"title\": \"Product Launch Day #79\",\n    \"tasks\": [\n        {\n            \"start_time\": \"10:00\",\n            \"end_time\": \"11:00\",\n            \"priority\": 4\n        },\n        {\n            \"label\": \"Code Review\",\n            \"start_time\": \"12:00\",\n            \"end_time\": \"13:00\",\n            \"priority\": 3\n        },\n        {\n            \"label\": \"Project Sync\",\n            \"start_time\": \"14:00\",\n            \"end_time\": \"15:00\",\n            \"priority\": 3\n        }\n    ]\n}",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": false
+  },
+  {
+    "id": 80,
+    "category": "missing_field",
+    "raw_output": "{\n    \"title\": \"Engineering Sprint #80\",\n    \"tasks\": [\n        {\n            \"start_time\": \"15:00\",\n            \"end_time\": \"16:00\",\n            \"priority\": 2\n        },\n        {\n            \"label\": \"Deep Work Block\",\n            \"start_time\": \"17:00\",\n            \"end_time\": \"18:00\",\n            \"priority\": 2\n        }\n    ]\n}",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": false
+  },
+  {
+    "id": 81,
+    "category": "missing_field",
+    "raw_output": "{\n    \"title\": \"Engineering Sprint #81\",\n    \"tasks\": [\n        {\n            \"start_time\": \"09:00\",\n            \"end_time\": \"10:00\",\n            \"priority\": 1\n        },\n        {\n            \"label\": \"Retrospective\",\n            \"start_time\": \"11:00\",\n            \"end_time\": \"12:00\",\n            \"priority\": 4\n        },\n        {\n            \"label\": \"Email Triage\",\n            \"start_time\": \"13:00\",\n            \"end_time\": \"14:00\",\n            \"priority\": 5\n        }\n    ]\n}",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": false
+  },
+  {
+    "id": 82,
+    "category": "missing_field",
+    "raw_output": "{\n    \"title\": \"Weekly Planning #82\",\n    \"tasks\": [\n        {\n            \"start_time\": \"07:00\",\n            \"end_time\": \"08:00\",\n            \"priority\": 4\n        },\n        {\n            \"label\": \"Customer Call\",\n            \"start_time\": \"09:00\",\n            \"end_time\": \"10:00\",\n            \"priority\": 5\n        }\n    ]\n}",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": false
+  },
+  {
+    "id": 83,
+    "category": "missing_field",
+    "raw_output": "{\n    \"title\": \"Product Launch Day #83\",\n    \"tasks\": [\n        {\n            \"start_time\": \"13:00\",\n            \"end_time\": \"14:00\",\n            \"priority\": 1\n        }\n    ]\n}",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": false
+  },
+  {
+    "id": 84,
+    "category": "missing_field",
+    "raw_output": "{\n    \"title\": \"Afternoon Work #84\",\n    \"tasks\": [\n        {\n            \"start_time\": \"13:00\",\n            \"end_time\": \"14:00\",\n            \"priority\": 5\n        },\n        {\n            \"label\": \"Project Sync\",\n            \"start_time\": \"15:00\",\n            \"end_time\": \"16:00\",\n            \"priority\": 4\n        }\n    ]\n}",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": false
+  },
+  {
+    "id": 85,
+    "category": "broken_syntax",
+    "raw_output": "{\n    \"title\": \"Weekly Planning #85\",\n    \"tasks\": [\n        {\n            \"label\": \"Budget Review\",\n            \"start_time\": \"13:00\",\n            \"end_time\": \"14:00\",\n            \"priority\": 1\n        },\n        {\n            \"label\": \"Customer Call\",\n            \"start_time\": \"15:00\",\n            \"end_time\": \"16:00\",\n            \"priority\": 3\n        }\n    ]\n",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": false
+  },
+  {
+    "id": 86,
+    "category": "broken_syntax",
+    "raw_output": "{\n    \"title\": \"Client Onboarding #86\",\n    \"tasks\": [\n        {\n            \"label\": \"Lunch Break\",\n            \"start_time\": \"13:00\",\n            \"end_time\": \"14:00\",\n            \"priority\": 4\n        },\n        {\n            \"label\": \"Deep Work Block\",\n            \"start_time\": \"15:00\",\n            \"end_time\": \"16:00\",\n            \"priority\": 5\n        },\n        {\n            \"label\": \"Morning Workout\",\n            \"start_time\": \"17:00\",\n            \"end_time\": \"18:00\",\n            \"priority\": 4\n        }\n    ]\n",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": false
+  },
+  {
+    "id": 87,
+    "category": "broken_syntax",
+    "raw_output": "{\n    \"title\": \"Product Launch Day #87\",\n    \"tasks\": [\n        {\n            \"label\": \"Code Review\",\n            \"start_time\": \"07:00\",\n            \"end_time\": \"08:00\",\n            \"priority\": 4\n        },\n        {\n            \"label\": \"Deep Work Block\",\n            \"start_time\": \"09:00\",\n            \"end_time\": \"10:00\",\n            \"priority\": 4\n        },\n        {\n            \"label\": \"Lunch Break\",\n            \"start_time\": \"11:00\",\n            \"end_time\": \"12:00\",\n            \"priority\": 1\n        }\n    ]\n",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": false
+  },
+  {
+    "id": 88,
+    "category": "broken_syntax",
+    "raw_output": "{\n    \"title\": \"Engineering Sprint #88\",\n    \"tasks\": [\n        {\n            \"label\": \"1-on-1 Meeting\",\n            \"start_time\": \"12:00\",\n            \"end_time\": \"13:00\",\n            \"priority\": 4\n        },\n        {\n            \"label\": \"Email Triage\",\n            \"start_time\": \"14:00\",\n            \"end_time\": \"15:00\",\n            \"priority\": 3\n        }\n    ]\n",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": false
+  },
+  {
+    "id": 89,
+    "category": "broken_syntax",
+    "raw_output": "{\n    \"title\": \"Weekly Planning #89\",\n    \"tasks\": [\n        {\n            \"label\": \"Design Review\",\n            \"start_time\": \"13:00\",\n            \"end_time\": \"14:00\",\n            \"priority\": 1\n        },\n        {\n            \"label\": \"Budget Review\",\n            \"start_time\": \"15:00\",\n            \"end_time\": \"16:00\",\n            \"priority\": 1\n        }\n    ]\n",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": false
+  },
+  {
+    "id": 90,
+    "category": "broken_syntax",
+    "raw_output": "{\n    \"title\": \"Afternoon Work #90\",\n    \"tasks\": [\n        {\n            \"label\": \"Draft Proposal\",\n            \"start_time\": \"07:00\",\n            \"end_time\": \"08:00\",\n            \"priority\": 2\n        },\n        {\n            \"label\": \"Code Review\",\n            \"start_time\": \"09:00\",\n            \"end_time\": \"10:00\",\n            \"priority\": 1\n        },\n        {\n            \"label\": \"Morning Workout\",\n            \"start_time\": \"11:00\",\n            \"end_time\": \"12:00\",\n            \"priority\": 2\n        }\n    ]\n",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": false
+  },
+  {
+    "id": 91,
+    "category": "broken_syntax",
+    "raw_output": "{\n    \"title\": \"Engineering Sprint #91\",\n    \"tasks\": [\n        {\n            \"label\": \"Project Sync\",\n            \"start_time\": \"09:00\",\n            \"end_time\": \"10:00\",\n            \"priority\": 2\n        }\n    ]\n",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": false
+  },
+  {
+    "id": 92,
+    "category": "broken_syntax",
+    "raw_output": "{\n    \"title\": \"Client Onboarding #92\",\n    \"tasks\": [\n        {\n            \"label\": \"1-on-1 Meeting\",\n            \"start_time\": \"08:00\",\n            \"end_time\": \"09:00\",\n            \"priority\": 4\n        },\n        {\n            \"label\": \"Design Review\",\n            \"start_time\": \"10:00\",\n            \"end_time\": \"11:00\",\n            \"priority\": 3\n        },\n        {\n            \"label\": \"Lunch Break\",\n            \"start_time\": \"12:00\",\n            \"end_time\": \"13:00\",\n            \"priority\": 5\n        }\n    ]\n",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": false
+  },
+  {
+    "id": 93,
+    "category": "broken_syntax",
+    "raw_output": "{\n    \"title\": \"Client Onboarding #93\",\n    \"tasks\": [\n        {\n            \"label\": \"Lunch Break\",\n            \"start_time\": \"08:00\",\n            \"end_time\": \"09:00\",\n            \"priority\": 3\n        },\n        {\n            \"label\": \"Client Demo\",\n            \"start_time\": \"10:00\",\n            \"end_time\": \"11:00\",\n            \"priority\": 5\n        },\n        {\n            \"label\": \"Morning Workout\",\n            \"start_time\": \"12:00\",\n            \"end_time\": \"13:00\",\n            \"priority\": 3\n        }\n    ]\n",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": false
+  },
+  {
+    "id": 94,
+    "category": "broken_syntax",
+    "raw_output": "{\n    \"title\": \"Weekly Planning #94\",\n    \"tasks\": [\n        {\n            \"label\": \"Customer Call\",\n            \"start_time\": \"13:00\",\n            \"end_time\": \"14:00\",\n            \"priority\": 2\n        },\n        {\n            \"label\": \"Code Review\",\n            \"start_time\": \"15:00\",\n            \"end_time\": \"16:00\",\n            \"priority\": 5\n        },\n        {\n            \"label\": \"Project Sync\",\n            \"start_time\": \"17:00\",\n            \"end_time\": \"18:00\",\n            \"priority\": 1\n        }\n    ]\n",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": false
+  },
+  {
+    "id": 95,
+    "category": "broken_syntax",
+    "raw_output": "{\n    \"title\": \"Morning Routine #95\",\n    \"tasks\": [\n        {\n            \"label\": \"Team Standup\",\n            \"start_time\": \"08:00\",\n            \"end_time\": \"09:00\",\n            \"priority\": 3\n        },\n        {\n            \"label\": \"Retrospective\",\n            \"start_time\": \"10:00\",\n            \"end_time\": \"11:00\",\n            \"priority\": 3\n        }\n    ]\n",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": false
+  },
+  {
+    "id": 96,
+    "category": "broken_syntax",
+    "raw_output": "{\n    \"title\": \"Weekly Planning #96\",\n    \"tasks\": [\n        {\n            \"label\": \"Morning Workout\",\n            \"start_time\": \"12:00\",\n            \"end_time\": \"13:00\",\n            \"priority\": 4\n        },\n        {\n            \"label\": \"Budget Review\",\n            \"start_time\": \"14:00\",\n            \"end_time\": \"15:00\",\n            \"priority\": 1\n        },\n        {\n            \"label\": \"Retrospective\",\n            \"start_time\": \"16:00\",\n            \"end_time\": \"17:00\",\n            \"priority\": 3\n        }\n    ]\n",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": false
+  },
+  {
+    "id": 97,
+    "category": "overlap_violation",
+    "raw_output": "{\n    \"title\": \"Client Onboarding #97\",\n    \"tasks\": [\n        {\n            \"label\": \"Retrospective\",\n            \"start_time\": \"09:00\",\n            \"end_time\": \"10:00\",\n            \"priority\": 2\n        },\n        {\n            \"label\": \"Design Review\",\n            \"start_time\": \"09:00\",\n            \"end_time\": \"10:00\",\n            \"priority\": 5\n        }\n    ]\n}",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": false
+  },
+  {
+    "id": 98,
+    "category": "overlap_violation",
+    "raw_output": "{\n    \"title\": \"Afternoon Work #98\",\n    \"tasks\": [\n        {\n            \"label\": \"Retrospective\",\n            \"start_time\": \"14:00\",\n            \"end_time\": \"15:00\",\n            \"priority\": 5\n        },\n        {\n            \"label\": \"Design Review\",\n            \"start_time\": \"14:00\",\n            \"end_time\": \"15:00\",\n            \"priority\": 3\n        }\n    ]\n}",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": false
+  },
+  {
+    "id": 99,
+    "category": "overlap_violation",
+    "raw_output": "{\n    \"title\": \"Engineering Sprint #99\",\n    \"tasks\": [\n        {\n            \"label\": \"Project Sync\",\n            \"start_time\": \"10:00\",\n            \"end_time\": \"11:30\",\n            \"priority\": 1\n        },\n        {\n            \"label\": \"1-on-1 Meeting\",\n            \"start_time\": \"11:00\",\n            \"end_time\": \"12:00\",\n            \"priority\": 2\n        }\n    ]\n}",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": false
+  },
+  {
+    "id": 100,
+    "category": "overlap_violation",
+    "raw_output": "{\n    \"title\": \"Afternoon Work #100\",\n    \"tasks\": [\n        {\n            \"label\": \"Email Triage\",\n            \"start_time\": \"13:00\",\n            \"end_time\": \"14:00\",\n            \"priority\": 1\n        },\n        {\n            \"label\": \"Budget Review\",\n            \"start_time\": \"13:00\",\n            \"end_time\": \"14:00\",\n            \"priority\": 3\n        },\n        {\n            \"label\": \"Lunch Break\",\n            \"start_time\": \"17:00\",\n            \"end_time\": \"18:00\",\n            \"priority\": 4\n        }\n    ]\n}",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": false
+  },
+  {
+    "id": 101,
+    "category": "overlap_violation",
+    "raw_output": "{\n    \"title\": \"Morning Routine #101\",\n    \"tasks\": [\n        {\n            \"label\": \"Email Triage\",\n            \"start_time\": \"11:00\",\n            \"end_time\": \"12:00\",\n            \"priority\": 3\n        },\n        {\n            \"label\": \"Design Review\",\n            \"start_time\": \"11:00\",\n            \"end_time\": \"12:00\",\n            \"priority\": 5\n        }\n    ]\n}",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": false
+  },
+  {
+    "id": 102,
+    "category": "overlap_violation",
+    "raw_output": "{\n    \"title\": \"Weekly Planning #102\",\n    \"tasks\": [\n        {\n            \"label\": \"Code Review\",\n            \"start_time\": \"10:00\",\n            \"end_time\": \"11:00\",\n            \"priority\": 2\n        },\n        {\n            \"label\": \"Retrospective\",\n            \"start_time\": \"10:00\",\n            \"end_time\": \"11:00\",\n            \"priority\": 4\n        },\n        {\n            \"label\": \"Project Sync\",\n            \"start_time\": \"14:00\",\n            \"end_time\": \"15:00\",\n            \"priority\": 4\n        }\n    ]\n}",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": false
+  },
+  {
+    "id": 103,
+    "category": "overlap_violation",
+    "raw_output": "{\n    \"title\": \"Weekly Planning #103\",\n    \"tasks\": [\n        {\n            \"label\": \"Onboarding Session\",\n            \"start_time\": \"14:00\",\n            \"end_time\": \"15:00\",\n            \"priority\": 1\n        },\n        {\n            \"label\": \"Code Review\",\n            \"start_time\": \"14:00\",\n            \"end_time\": \"15:00\",\n            \"priority\": 3\n        },\n        {\n            \"label\": \"Project Sync\",\n            \"start_time\": \"18:00\",\n            \"end_time\": \"19:00\",\n            \"priority\": 4\n        }\n    ]\n}",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": false
+  },
+  {
+    "id": 104,
+    "category": "overlap_violation",
+    "raw_output": "{\n    \"title\": \"Client Onboarding #104\",\n    \"tasks\": [\n        {\n            \"label\": \"Project Sync\",\n            \"start_time\": \"10:00\",\n            \"end_time\": \"11:30\",\n            \"priority\": 1\n        },\n        {\n            \"label\": \"1-on-1 Meeting\",\n            \"start_time\": \"11:00\",\n            \"end_time\": \"12:00\",\n            \"priority\": 2\n        }\n    ]\n}",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": false
+  },
+  {
+    "id": 105,
+    "category": "overlap_violation",
+    "raw_output": "{\n    \"title\": \"Product Launch Day #105\",\n    \"tasks\": [\n        {\n            \"label\": \"Retrospective\",\n            \"start_time\": \"12:00\",\n            \"end_time\": \"13:00\",\n            \"priority\": 5\n        },\n        {\n            \"label\": \"Email Triage\",\n            \"start_time\": \"12:00\",\n            \"end_time\": \"13:00\",\n            \"priority\": 3\n        },\n        {\n            \"label\": \"Onboarding Session\",\n            \"start_time\": \"16:00\",\n            \"end_time\": \"17:00\",\n            \"priority\": 3\n        }\n    ]\n}",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": false
+  },
+  {
+    "id": 106,
+    "category": "overlap_violation",
+    "raw_output": "{\n    \"title\": \"Weekly Planning #106\",\n    \"tasks\": [\n        {\n            \"label\": \"Client Demo\",\n            \"start_time\": \"10:00\",\n            \"end_time\": \"11:00\",\n            \"priority\": 2\n        },\n        {\n            \"label\": \"Email Triage\",\n            \"start_time\": \"10:00\",\n            \"end_time\": \"11:00\",\n            \"priority\": 1\n        }\n    ]\n}",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": false
+  },
+  {
+    "id": 107,
+    "category": "overlap_violation",
+    "raw_output": "{\n    \"title\": \"Afternoon Work #107\",\n    \"tasks\": [\n        {\n            \"label\": \"1-on-1 Meeting\",\n            \"start_time\": \"09:00\",\n            \"end_time\": \"10:00\",\n            \"priority\": 2\n        },\n        {\n            \"label\": \"Budget Review\",\n            \"start_time\": \"09:00\",\n            \"end_time\": \"10:00\",\n            \"priority\": 3\n        },\n        {\n            \"label\": \"Sprint Planning\",\n            \"start_time\": \"13:00\",\n            \"end_time\": \"14:00\",\n            \"priority\": 1\n        }\n    ]\n}",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": false
+  },
+  {
+    "id": 108,
+    "category": "overlap_violation",
+    "raw_output": "{\n    \"title\": \"Weekly Planning #108\",\n    \"tasks\": [\n        {\n            \"label\": \"Draft Proposal\",\n            \"start_time\": \"10:00\",\n            \"end_time\": \"11:00\",\n            \"priority\": 2\n        },\n        {\n            \"label\": \"Sprint Planning\",\n            \"start_time\": \"10:00\",\n            \"end_time\": \"11:00\",\n            \"priority\": 1\n        }\n    ]\n}",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": false
+  },
+  {
+    "id": 109,
+    "category": "range_violation",
+    "raw_output": "{\n    \"title\": \"Weekly Planning #109\",\n    \"tasks\": [\n        {\n            \"label\": \"Design Review\",\n            \"start_time\": \"09:00\",\n            \"end_time\": \"10:00\",\n            \"priority\": 99\n        },\n        {\n            \"label\": \"Team Standup\",\n            \"start_time\": \"11:00\",\n            \"end_time\": \"12:00\",\n            \"priority\": 5\n        },\n        {\n            \"label\": \"Sprint Planning\",\n            \"start_time\": \"13:00\",\n            \"end_time\": \"14:00\",\n            \"priority\": 2\n        }\n    ]\n}",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": false
+  },
+  {
+    "id": 110,
+    "category": "range_violation",
+    "raw_output": "{\n    \"title\": \"Engineering Sprint #110\",\n    \"tasks\": [\n        {\n            \"label\": \"Morning Workout\",\n            \"start_time\": \"08:00\",\n            \"end_time\": \"09:00\",\n            \"priority\": 99\n        },\n        {\n            \"label\": \"Sprint Planning\",\n            \"start_time\": \"10:00\",\n            \"end_time\": \"11:00\",\n            \"priority\": 4\n        }\n    ]\n}",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": false
+  },
+  {
+    "id": 111,
+    "category": "range_violation",
+    "raw_output": "{\n    \"title\": \"Morning Routine #111\",\n    \"tasks\": [\n        {\n            \"label\": \"Lunch Break\",\n            \"start_time\": \"12:00\",\n            \"end_time\": \"13:00\",\n            \"priority\": 99\n        },\n        {\n            \"label\": \"Design Review\",\n            \"start_time\": \"14:00\",\n            \"end_time\": \"15:00\",\n            \"priority\": 4\n        }\n    ]\n}",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": false
+  },
+  {
+    "id": 112,
+    "category": "range_violation",
+    "raw_output": "{\n    \"title\": \"Client Onboarding #112\",\n    \"tasks\": [\n        {\n            \"label\": \"Budget Review\",\n            \"start_time\": \"13:00\",\n            \"end_time\": \"14:00\",\n            \"priority\": 99\n        }\n    ]\n}",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": false
+  },
+  {
+    "id": 113,
+    "category": "range_violation",
+    "raw_output": "{\n    \"title\": \"Client Onboarding #113\",\n    \"tasks\": [\n        {\n            \"label\": \"Deep Work Block\",\n            \"start_time\": \"07:00\",\n            \"end_time\": \"08:00\",\n            \"priority\": 99\n        },\n        {\n            \"label\": \"Sprint Planning\",\n            \"start_time\": \"09:00\",\n            \"end_time\": \"10:00\",\n            \"priority\": 1\n        },\n        {\n            \"label\": \"Project Sync\",\n            \"start_time\": \"11:00\",\n            \"end_time\": \"12:00\",\n            \"priority\": 1\n        }\n    ]\n}",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": false
+  },
+  {
+    "id": 114,
+    "category": "range_violation",
+    "raw_output": "{\n    \"title\": \"Client Onboarding #114\",\n    \"tasks\": [\n        {\n            \"label\": \"Customer Call\",\n            \"start_time\": \"10:00\",\n            \"end_time\": \"11:00\",\n            \"priority\": 99\n        },\n        {\n            \"label\": \"Onboarding Session\",\n            \"start_time\": \"12:00\",\n            \"end_time\": \"13:00\",\n            \"priority\": 3\n        }\n    ]\n}",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": false
+  },
+  {
+    "id": 115,
+    "category": "range_violation",
+    "raw_output": "{\n    \"title\": \"Weekly Planning #115\",\n    \"tasks\": [\n        {\n            \"label\": \"Team Standup\",\n            \"start_time\": \"11:00\",\n            \"end_time\": \"12:00\",\n            \"priority\": 99\n        },\n        {\n            \"label\": \"Client Demo\",\n            \"start_time\": \"13:00\",\n            \"end_time\": \"14:00\",\n            \"priority\": 2\n        }\n    ]\n}",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": false
+  },
+  {
+    "id": 116,
+    "category": "range_violation",
+    "raw_output": "{\n    \"title\": \"Afternoon Work #116\",\n    \"tasks\": [\n        {\n            \"label\": \"Code Review\",\n            \"start_time\": \"11:00\",\n            \"end_time\": \"12:00\",\n            \"priority\": 99\n        }\n    ]\n}",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": false
+  },
+  {
+    "id": 117,
+    "category": "range_violation",
+    "raw_output": "{\n    \"title\": \"Morning Routine #117\",\n    \"tasks\": [\n        {\n            \"label\": \"Code Review\",\n            \"start_time\": \"15:00\",\n            \"end_time\": \"16:00\",\n            \"priority\": 99\n        }\n    ]\n}",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": false
+  },
+  {
+    "id": 118,
+    "category": "range_violation",
+    "raw_output": "{\n    \"title\": \"Product Launch Day #118\",\n    \"tasks\": [\n        {\n            \"label\": \"Budget Review\",\n            \"start_time\": \"14:00\",\n            \"end_time\": \"15:00\",\n            \"priority\": 99\n        },\n        {\n            \"label\": \"Team Standup\",\n            \"start_time\": \"16:00\",\n            \"end_time\": \"17:00\",\n            \"priority\": 2\n        }\n    ]\n}",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": false
+  },
+  {
+    "id": 119,
+    "category": "range_violation",
+    "raw_output": "{\n    \"title\": \"Morning Routine #119\",\n    \"tasks\": [\n        {\n            \"label\": \"Onboarding Session\",\n            \"start_time\": \"11:00\",\n            \"end_time\": \"12:00\",\n            \"priority\": 99\n        },\n        {\n            \"label\": \"Project Sync\",\n            \"start_time\": \"13:00\",\n            \"end_time\": \"14:00\",\n            \"priority\": 3\n        },\n        {\n            \"label\": \"1-on-1 Meeting\",\n            \"start_time\": \"15:00\",\n            \"end_time\": \"16:00\",\n            \"priority\": 4\n        }\n    ]\n}",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": false
+  },
+  {
+    "id": 120,
+    "category": "range_violation",
+    "raw_output": "{\n    \"title\": \"Product Launch Day #120\",\n    \"tasks\": [\n        {\n            \"label\": \"Deep Work Block\",\n            \"start_time\": \"10:00\",\n            \"end_time\": \"11:00\",\n            \"priority\": 99\n        },\n        {\n            \"label\": \"Deep Work Block\",\n            \"start_time\": \"12:00\",\n            \"end_time\": \"13:00\",\n            \"priority\": 1\n        },\n        {\n            \"label\": \"Team Standup\",\n            \"start_time\": \"14:00\",\n            \"end_time\": \"15:00\",\n            \"priority\": 2\n        }\n    ]\n}",
+    "expected_pass_raw": false,
+    "expected_pass_after_repair": false
+  }
+]
